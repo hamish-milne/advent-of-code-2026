@@ -8,6 +8,6 @@ for x in ids:
     counts[x] += 1
 
 sorted = list(counts.items())
-sorted.sort(key=lambda a: a[1], reverse=True)
-print(prod([x[0] for x in sorted[0:3]]))
-print(prod([x[0] for x in sorted[-3:]]))
+sorted.sort(key=lambda a: a[1])
+sortedIDs = [x[0] for x in sorted]
+print(prod(sortedIDs[-3:]), prod(sortedIDs[:3]))
